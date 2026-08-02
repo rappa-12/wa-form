@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masukkan Nomor WhatsApp</title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <!-- Foto -->
+            <img
+                src="{{ url_for('static', filename='cat.jpg') }}"
+                class="profile"
+                alt="Profile">
+
+            <h1>masuk ke wa ga si?</h1>
+
+            <p class="subtitle">
+                hehehehehehehehehe.
+            </p>
+
+            <form id="waForm">
+
+                <div class="input-box">
+
+                    <label>
+                        Preferable Contact Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nama"
+                        name="nama"
+                        placeholder="Untuk disimpan di kontak">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>
+                        Nomor WhatsApp
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="nomor"
+                        name="nomor"
+                        placeholder="08xxxxxxxxxx"
+                        required>
+
+                </div>
+
+                <button
+                    type="submit"
+                    id="submitButton">
+
+                    Submit
+
+                </button>
+
+            </form>
+
+            <div id="loading" class="loading hidden">
+                Mengirim...
+            </div>
+
+            <div id="message" class="message hidden">
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
